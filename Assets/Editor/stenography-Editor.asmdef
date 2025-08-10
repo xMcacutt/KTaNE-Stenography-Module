@@ -1,0 +1,10 @@
+{
+  "name": "stenography-Editor",
+  "references": [
+    "stenography"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": []
+}

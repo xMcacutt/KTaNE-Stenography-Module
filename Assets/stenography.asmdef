@@ -1,0 +1,8 @@
+{
+  "name": "stenography",
+  "references": [
+    "GameProxies"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": []
+}
